@@ -1,0 +1,17 @@
+{
+  "base": "USD",
+  "quote": "CNY",
+  "rate": 6.6604642593957255,
+  "rate_date": "2026-12-02",
+  "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+  "feed": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "method": "ECB CNY per EUR / USD per EUR",
+  "eur_usd": "1.0856",
+  "eur_cny": "7.2306",
+  "observed_at": "2026-12-03T07:55:39.948449+00:00",
+  "stale": false,
+  "evidence": {
+    "raw": "data/raw/bc/bc97a357b969bef6247b0f0c1b19998f98c7aca06d88a193735c5d67fd19e310.xml.gz",
+    "sha256": "bc97a357b969bef6247b0f0c1b19998f98c7aca06d88a193735c5d67fd19e310"
+  }
+}
