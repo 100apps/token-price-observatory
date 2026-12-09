@@ -1,23 +1,23 @@
 {
-  "attempted_at": "2026-12-08T18:51:33.719321+00:00",
-  "last_success_at": "2026-12-08T18:51:33.719321+00:00",
+  "attempted_at": "2026-12-09T14:58:38.693540+00:00",
+  "last_success_at": "2026-12-09T14:58:38.693540+00:00",
   "status": "degraded",
-  "fresh_official_quotes": 628,
+  "fresh_official_quotes": 612,
   "failed_sources": [
     "bailian",
     "openai",
     "minimax"
   ],
-  "review_warnings": 217,
+  "review_warnings": 233,
   "sources": [
     {
       "provider": "fx_ecb",
       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "attempted_at": "2026-12-08T18:51:33.719321+00:00",
-      "raw": "data/raw/a1/a1adc133a7b2add3d945418862bb840dd4fe28a0a806c59ff530993fd51ff894.xml.gz",
-      "sha256": "a1adc133a7b2add3d945418862bb840dd4fe28a0a806c59ff530993fd51ff894",
+      "attempted_at": "2026-12-09T14:58:38.693540+00:00",
+      "raw": "data/raw/d9/d9de4f90c1a4bc962980da743cfc0b2f33c8d8ea8dbf27ac46603b8ee87717d8.xml.gz",
+      "sha256": "d9de4f90c1a4bc962980da743cfc0b2f33c8d8ea8dbf27ac46603b8ee87717d8",
       "status": "parsed",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "count": 1
     },
     {
@@ -25,12 +25,14 @@
       "url": "https://openrouter.ai/api/v1/models",
       "final_url": "https://openrouter.ai/api/v1/models",
       "status": "parsed",
-      "sha256": "ab16af1d76cf0b6703dc2fbfcd3fc8a0e96df4c7105729c0a1dc3c036bd0d19b",
-      "raw": "data/raw/ab/ab16af1d76cf0b6703dc2fbfcd3fc8a0e96df4c7105729c0a1dc3c036bd0d19b.json.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "69e5b02555b1644bfedd699c745a2f7b43d56278d6a02e6ebbc98533401e7139",
+      "raw": "data/raw/69/69e5b02555b1644bfedd699c745a2f7b43d56278d6a02e6ebbc98533401e7139.json.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "warnings": [
+        "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen4-35b-a3b:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:inclusionai/lingsante-3.1-air-vl:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:xiaomi/mimo-v2.6-flash-mopd:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:thinkingmachines/inkling-2-mini:tee:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:tencent/hy4-flash:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemini-4-carbon:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemini-4-carbon:batch:standard / input",
@@ -38,6 +40,7 @@
         "Price changed over 50% or crossed zero; manual review required: openrouter:tencent/hy4:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:particle-ai/particle-1:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:moonshotai/kimi-k3.1-pro:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:minimax/minimax-m3.1-flash:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4.1-flash-1017:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4.1-flash-1017:batch:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemini-4-argon:standard / input",
@@ -45,24 +48,35 @@
         "Price changed over 50% or crossed zero; manual review required: openrouter:inclusionai/ling-3.1-flash:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:~deepseek/deepseek-flash-latest:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:~openai/gpt-astra-latest:standard / cache_read",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4.1-flash:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4.1-flash:batch:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:z-ai/glm-5.3-flash:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:z-ai/glm-5.3-flash:batch:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4-flash-vision-exp:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:~z-ai/glm-latest:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3.8-27b:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3.8-27b:tee:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:sakana/sakana-namazu:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:tencent/hy3:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:nvidia/nemotron-3-ultra-550b-a55b:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:~google/gemini-pro-latest:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:~google/gemini-flash-latest:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3.6-35b-a3b:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3.6-27b:standard / cache_read",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3.6-27b:tee:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4-pro:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:z-ai/glm-5.1:tee:standard / cache_read",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemma-4-26b-a4b-it:tee:standard / cache_read",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemma-4-31b-it:tee:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:minimax/minimax-m2.7:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3.5-27b:standard / output",
         "Price changed over 50% or crossed zero; manual review required: openrouter:minimax/minimax-m2.5:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v3.2:standard / cache_read",
         "Price changed over 50% or crossed zero; manual review required: openrouter:openai/gpt-oss-safeguard-20b:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:openai/gpt-oss-120b:standard / input",
-        "Price changed over 50% or crossed zero; manual review required: openrouter:qwen/qwen3-coder-30b-a3b-instruct:standard / input",
+        "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemma-3-4b-it:standard / output",
         "Price changed over 50% or crossed zero; manual review required: openrouter:google/gemma-3-27b-it:standard / output",
+        "Quote no longer parsed; archived until confirmed removed: openrouter:tencent/hy4-preview:standard",
         "Quote no longer parsed; archived until confirmed removed: openrouter:stealth/tinsel-alpha:standard",
         "Quote no longer parsed; archived until confirmed removed: openrouter:amazon/nova-premier-v1:standard",
         "Quote no longer parsed; archived until confirmed removed: openrouter:baidu/ernie-5.5-flash-preview:free:standard",
@@ -140,9 +154,9 @@
       "url": "https://bailian.console.aliyun.com/cn-beijing/model/market",
       "final_url": "https://bailian-cs.console.aliyun.com/cli/api.json?action=BroadScopeAspnGateway&product=sfm_bailian&api=zeldaHttp.dashscopeModel.%2Fzelda%2Fapi%2Fv1%2FmodelCenter%2FlistFoundationModels",
       "status": "failed",
-      "sha256": "004817eec0d8ef2704af5e91194316a1a45c6ac9d750cc5a2efb5103e3fe9482",
-      "raw": "data/raw/00/004817eec0d8ef2704af5e91194316a1a45c6ac9d750cc5a2efb5103e3fe9482.json.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "cc02711867ff4a2920bf36e62b61712bcf7c40c8332a4eecccf71b2d17a7e30d",
+      "raw": "data/raw/cc/cc02711867ff4a2920bf36e62b61712bcf7c40c8332a4eecccf71b2d17a7e30d.json.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "error": "Quote count dropped more than 30%; review source structure"
     },
     {
@@ -150,18 +164,18 @@
       "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "final_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "status": "archived",
-      "sha256": "b6b941a316425c78e29a16f7b048171a63b0b4205a8ff6dfb6acedd1fb86a864",
-      "raw": "data/raw/b6/b6b941a316425c78e29a16f7b048171a63b0b4205a8ff6dfb6acedd1fb86a864.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "b94708c8b71d9434b9d1efe49ee29435bd046345798d83a7f6703bccb02b688c",
+      "raw": "data/raw/b9/b94708c8b71d9434b9d1efe49ee29435bd046345798d83a7f6703bccb02b688c.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "community",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "final_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "status": "parsed",
-      "sha256": "ca96a63243785dce4adeda23fc583083ad3c79330d419c43eb4bb787c1c35c1e",
-      "raw": "data/raw/ca/ca96a63243785dce4adeda23fc583083ad3c79330d419c43eb4bb787c1c35c1e.json.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "4d0def7e3cc34da66e35eef94cf38582adbcba1d3a43071e5287c7e232b0df6b",
+      "raw": "data/raw/4d/4d0def7e3cc34da66e35eef94cf38582adbcba1d3a43071e5287c7e232b0df6b.json.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: together_ai:together_ai/Qwen/Qwen3.7-Max:standard / input",
         "Price changed over 50% or crossed zero; manual review required: gemini:gemini/gemini-4-argon:standard / input",
@@ -259,9 +273,9 @@
       "url": "https://developers.openai.com/api/docs/pricing",
       "final_url": "https://developers.openai.com/api/docs/pricing",
       "status": "failed",
-      "sha256": "8661327d9b47ec9ebf539604e6b85b21d71b0505a47985926fb0e909dc92b90f",
-      "raw": "data/raw/86/8661327d9b47ec9ebf539604e6b85b21d71b0505a47985926fb0e909dc92b90f.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "0e8f65dabc3c0fbf10275b5bc700c834825c8732fcdc0ebd84530dbf0367eefe",
+      "raw": "data/raw/0e/0e8f65dabc3c0fbf10275b5bc700c834825c8732fcdc0ebd84530dbf0367eefe.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "error": "Conflicting duplicate quote: openai:gpt-6.2-astra:ultrafast"
     },
     {
@@ -269,9 +283,9 @@
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "final_url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "parsed",
-      "sha256": "d6585f602a095afd9ea9249ddbb30a79efaf65cd130fdae1db1a76a2bcb06693",
-      "raw": "data/raw/d6/d6585f602a095afd9ea9249ddbb30a79efaf65cd130fdae1db1a76a2bcb06693.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "790173662e52bc92ae5bc2ea09b261c3292daefe3aca1363d2102a2d2df7d87d",
+      "raw": "data/raw/79/790173662e52bc92ae5bc2ea09b261c3292daefe3aca1363d2102a2d2df7d87d.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "count": 22
     },
     {
@@ -279,9 +293,9 @@
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "final_url": "https://aistudio.google.com/docs/pricing",
       "status": "archived",
-      "sha256": "385e626db70ecaeded5826dc14c14e10019b38dfa9b84bee5955c6e1ed35085b",
-      "raw": "data/raw/38/385e626db70ecaeded5826dc14c14e10019b38dfa9b84bee5955c6e1ed35085b.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "45a927c04ff41d450412adde85c802006e546c4d2ea155c2d2c945101aefdc38",
+      "raw": "data/raw/45/45a927c04ff41d450412adde85c802006e546c4d2ea155c2d2c945101aefdc38.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "deepseek",
@@ -290,7 +304,7 @@
       "status": "parsed",
       "sha256": "d7106f8b76dc7369aa5230c753277961ffb64f5bf99bf0e44d43c11fdf654a36",
       "raw": "data/raw/d7/d7106f8b76dc7369aa5230c753277961ffb64f5bf99bf0e44d43c11fdf654a36.md.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "count": 4
     },
     {
@@ -298,9 +312,9 @@
       "url": "https://platform.kimi.com/docs/pricing/chat",
       "final_url": "https://platform.kimi.com/docs/pricing/chat",
       "status": "parsed",
-      "sha256": "b413f81c158c5ee54e295944a51ed5c1b3f9ad6add7dac5dca08e805759077ed",
-      "raw": "data/raw/b4/b413f81c158c5ee54e295944a51ed5c1b3f9ad6add7dac5dca08e805759077ed.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "3095c5ad594e1cb8f1884168d62247411d63ab699edf426b1da19b1d0743e927",
+      "raw": "data/raw/30/3095c5ad594e1cb8f1884168d62247411d63ab699edf426b1da19b1d0743e927.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "warnings": [
         "Quote no longer parsed; archived until confirmed removed: moonshot:cn:kimi-k2.7-code:8849979a5d90",
         "Quote no longer parsed; archived until confirmed removed: moonshot:cn:kimi-k2.7-code-highspeed:06fba2de0cf8",
@@ -315,7 +329,7 @@
       "status": "parsed",
       "sha256": "6efd5be84d93d3c38ec48bc18907d0d478d6ab1899c6382d32037165291f035b",
       "raw": "data/raw/6e/6efd5be84d93d3c38ec48bc18907d0d478d6ab1899c6382d32037165291f035b.md.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "count": 45
     },
     {
@@ -323,19 +337,21 @@
       "url": "https://www.volcengine.com/docs/82379/1544106",
       "final_url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
       "status": "archived",
-      "sha256": "36932a1aec095f8f8be35df220493dbbee6fe0add6f220e13a2e893783f8766b",
-      "raw": "data/raw/36/36932a1aec095f8f8be35df220493dbbee6fe0add6f220e13a2e893783f8766b.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "1f1bb4d7cea5133b0a6c7854b560e42ccc15e5d5df27770aa43166365ce67582",
+      "raw": "data/raw/1f/1f1bb4d7cea5133b0a6c7854b560e42ccc15e5d5df27770aa43166365ce67582.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "siliconflow",
       "url": "https://siliconflow.cn/pricing",
       "final_url": "https://www.siliconflow.cn/pricing",
       "status": "parsed",
-      "sha256": "97c45c6184c72c86c84ce8b35d67b10d50615291a13acadda6a847909f3d8092",
-      "raw": "data/raw/97/97c45c6184c72c86c84ce8b35d67b10d50615291a13acadda6a847909f3d8092.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "22eb1be9f85c58ff58ca42b9dc8e8e0d540cbe4b2d25d7777819f60dc693b1b7",
+      "raw": "data/raw/22/22eb1be9f85c58ff58ca42b9dc8e8e0d540cbe4b2d25d7777819f60dc693b1b7.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "warnings": [
+        "Quote no longer parsed; archived until confirmed removed: siliconflow:tencent/Hy4-preview:standard",
+        "Quote no longer parsed; archived until confirmed removed: siliconflow:BAAI/bge-large-zh-v1.5:standard",
         "Quote no longer parsed; archived until confirmed removed: siliconflow:BAAI/bge-large-en-v1.5:standard",
         "Quote no longer parsed; archived until confirmed removed: siliconflow:XingChenAGI/Xing4.0-29B:standard",
         "Quote no longer parsed; archived until confirmed removed: siliconflow:zai-org/GLM-4.5V:standard",
@@ -355,18 +371,18 @@
       "url": "https://cloud.tencent.com/document/product/1729/97731",
       "final_url": "https://cloud.tencent.com/document/product/1729/97731",
       "status": "archived",
-      "sha256": "a02adbc302b5991aebc75ea10386f5eb128254684bd88abd85ca7517f3be32d3",
-      "raw": "data/raw/a0/a02adbc302b5991aebc75ea10386f5eb128254684bd88abd85ca7517f3be32d3.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "894abc60e27a6d620b2ae92655a7d3c92d567b3d37d768835e31ad4ef6676a2f",
+      "raw": "data/raw/89/894abc60e27a6d620b2ae92655a7d3c92d567b3d37d768835e31ad4ef6676a2f.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "minimax",
       "url": "https://platform.minimax.cn/docs/pricing/overview",
       "final_url": "https://platform.minimax.cn/docs/pricing/overview",
       "status": "failed",
-      "sha256": "cc8e5d47b4c45435a0445bd289ea28dfa7df392f4848631e757c87b01f98c691",
-      "raw": "data/raw/cc/cc8e5d47b4c45435a0445bd289ea28dfa7df392f4848631e757c87b01f98c691.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "71b8916f8f1de90db66bfb12b485a41ce070982cded78e07d94721fa19887075",
+      "raw": "data/raw/71/71b8916f8f1de90db66bfb12b485a41ce070982cded78e07d94721fa19887075.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "error": "No prices parsed"
     },
     {
@@ -376,16 +392,16 @@
       "status": "archived",
       "sha256": "25eb8e6248a001c95d9cc6c34bf9cee6cbb702cfee10042de74267bb7f765f91",
       "raw": "data/raw/25/25eb8e6248a001c95d9cc6c34bf9cee6cbb702cfee10042de74267bb7f765f91.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "xai",
       "url": "https://docs.x.ai/docs/models",
       "final_url": "https://docs.grok.com/developers/models",
       "status": "archived",
-      "sha256": "9e9896d32e27a056baf2b67a6807b98b79cdb56abf92c261e4dd795a5d376599",
-      "raw": "data/raw/9e/9e9896d32e27a056baf2b67a6807b98b79cdb56abf92c261e4dd795a5d376599.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "07dc3716889330583efb9907bf3d513a9effa8f0bb3a7a67391f9c3bc963303d",
+      "raw": "data/raw/07/07dc3716889330583efb9907bf3d513a9effa8f0bb3a7a67391f9c3bc963303d.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "together_ai",
@@ -394,16 +410,16 @@
       "status": "archived",
       "sha256": "a9c2abdd175976ec93c27476dff4786b2c8c81b5e51d54ad7a631ad49feb21f6",
       "raw": "data/raw/a9/a9c2abdd175976ec93c27476dff4786b2c8c81b5e51d54ad7a631ad49feb21f6.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "deepinfra",
       "url": "https://api.deepinfra.com/models/list",
       "final_url": "https://api.deepinfra.com/models/list",
       "status": "parsed",
-      "sha256": "1769a6460695afeed9c9262af2b775945de246406765c2b4732dc2e263681eec",
-      "raw": "data/raw/17/1769a6460695afeed9c9262af2b775945de246406765c2b4732dc2e263681eec.json.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00",
+      "sha256": "f16462d36bbd64e86a05975f86f26cde7ceb19c2eeeab621a2e1d98125d843f8",
+      "raw": "data/raw/f1/f16462d36bbd64e86a05975f86f26cde7ceb19c2eeeab621a2e1d98125d843f8.json.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00",
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: deepinfra:inclusionAI/LingSante-3.1-air-VL:standard / input",
         "Quote no longer parsed; archived until confirmed removed: deepinfra:inclusionAI/Ling-3.0-flash:standard",
@@ -425,27 +441,27 @@
       "url": "https://fireworks.ai/pricing",
       "final_url": "https://fireworks.ai/pricing",
       "status": "archived",
-      "sha256": "21d3d938fe44830f5c201e2db66588f142b709dc770527c7d511ee913d4d8d71",
-      "raw": "data/raw/21/21d3d938fe44830f5c201e2db66588f142b709dc770527c7d511ee913d4d8d71.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "5a4b20a8920e35aab1c620a7d2c270bf7c52b4f9d75615aa63e670882edf8c0b",
+      "raw": "data/raw/5a/5a4b20a8920e35aab1c620a7d2c270bf7c52b4f9d75615aa63e670882edf8c0b.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "bedrock",
       "url": "https://aws.amazon.com/bedrock/pricing/",
       "final_url": "https://aws.amazon.com/bedrock/pricing/",
       "status": "archived",
-      "sha256": "bbe444c2586b0feda97f29e434e1cacaf4626f930e684a2ca3bcb0bab27f418e",
-      "raw": "data/raw/bb/bbe444c2586b0feda97f29e434e1cacaf4626f930e684a2ca3bcb0bab27f418e.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "be3694aeaca5c329dc7cf575a71490b702a1d57aa9b2d553a41d2a63651bd936",
+      "raw": "data/raw/be/be3694aeaca5c329dc7cf575a71490b702a1d57aa9b2d553a41d2a63651bd936.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     },
     {
       "provider": "azure",
       "url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
       "final_url": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
       "status": "archived",
-      "sha256": "2b360e33dbc713cf59b141f2cc2f9a09d7e36cd072eb5acd335625ab209491e3",
-      "raw": "data/raw/2b/2b360e33dbc713cf59b141f2cc2f9a09d7e36cd072eb5acd335625ab209491e3.html.gz",
-      "fetched_at": "2026-12-08T18:51:33.719321+00:00"
+      "sha256": "a12484ce22901dfdc74c449832922c7b73ca88ee4ee3d4958b58a64d52be0a66",
+      "raw": "data/raw/a1/a12484ce22901dfdc74c449832922c7b73ca88ee4ee3d4958b58a64d52be0a66.html.gz",
+      "fetched_at": "2026-12-09T14:58:38.693540+00:00"
     }
   ]
 }
