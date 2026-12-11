@@ -8,7 +8,7 @@
   "method": "ECB CNY per EUR / USD per EUR",
   "eur_usd": "1.0820",
   "eur_cny": "7.2284",
-  "observed_at": "2026-12-11T18:18:39.656098+00:00",
+  "observed_at": "2026-12-11T23:46:43.412316+00:00",
   "stale": false,
   "evidence": {
     "raw": "data/raw/4e/4ef29add9d31dfdd2f962b4b9fdf8409aef93cfc80c941f2f85d50f7d8b4529f.xml.gz",
