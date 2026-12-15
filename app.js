@@ -2,7 +2,7 @@ import{calculate,convert,formatTokenCount,formatUnitRate}from'./calc.mjs';
 import{defaults,normalize,readState,writeState}from'./url-state.mjs';
 import{isReliable}from'./quality.mjs';
 import{chooseQuote,costParts,rankQuotes}from'./selection.mjs';
-import{platformName,platformRank,selectModels,groupModels}from'./catalog.mjs';
+import{platformName,platformRank,selectModels,groupModels}from'./catalog.mjs?v=2.6.0';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const v=new URL(u,location.href);return ['http:','https:'].includes(v.protocol)?esc(v.href):'#'}catch{return '#'}};
 let marketFX, healthSnapshot, data,limit=100,historyCache=new Map(),active='prices',collapsed=new Set(),allPlatforms=new Set(),platformLimits=new Map(),quoteExpanded=new Set();
