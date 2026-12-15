@@ -1,5 +1,9 @@
 import{test}from'node:test';import assert from'node:assert/strict';import{selectModels,recommendationRank,groupModels}from'../catalog.mjs';
 const row=(model,variant='standard')=>({provider:'openrouter',model,variant});
+test('daily ranks include new models absent from the legacy shortlist',()=>{
+ const rows=[{...row('vendor/old'),recent_rank:1},{...row('vendor/new'),recent_rank:0}];
+ assert.deepEqual(selectModels(rows).groups.map(g=>g.name),['vendor/new','vendor/old']);
+});
 test('recommended models replace free, obscure and dated entries in default view',()=>{
  const rows=[row('stealth/crouton-alpha'),row('random/unknown'),row('openai/gpt-6.1-sol:free'),row('openai/gpt-6.1-sol-2026-10-01'),row('openai/gpt-6.1-sol'),row('anthropic/claude-sonnet-5.5')];
  const result=selectModels(rows);assert.deepEqual(result.groups.map(g=>g.name),['openai/gpt-6.1-sol','anthropic/claude-sonnet-5.5']);

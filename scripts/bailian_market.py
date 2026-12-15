@@ -88,4 +88,5 @@ def parse(body,as_of=None):
       variant='北京 / '+mode+' / '+label+' / '+rg.get('rangeName','未标注上下文范围')
       identity=(m['model'],variant,m.get('inferenceProvider'),m.get('serviceSites'))
       result.append(dict(id='bailian:market:'+hashlib.sha256(repr(identity).encode()).hexdigest()[:18],provider='bailian',platform='阿里云百炼',model=m['model'],canonical=m['model'].lower().split('/')[-1],currency='CNY',input=a,output=b,cache_read=c,source=MARKET,provenance='official',variant=variant,pricing_basis='market_catalog',calculation_blocked=False,cache_supported=not mode.startswith('Batch'),conditions=dict(region='cn-beijing',service_sites=m.get('serviceSites'),inference_provider=m.get('inferenceProvider'),context_range=rg.get('rangeName'),time_band=band,mode=mode,batch_promotion_source=BATCH_DOC if batch_chat else None,discount_applied=.5 if batch_chat else 1,prices=selected,doc_url=m.get('docUrl')),notes='百炼公开模型市场当前报价；非账号结算价。忙闲时、上下文与 Batch 条件分别展示；套餐/领券优惠、显式缓存写入和工具费用不自动套用。Batch 不支持缓存；Batch Chat 限时5折仅在目录折扣字段与当日抓取的官方规则同时成立时计算，不叠加到其他模式。'))
+      result[-1]['listed_at']=m.get('latestOnlineAt')
  return result

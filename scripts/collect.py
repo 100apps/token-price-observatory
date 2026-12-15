@@ -3,8 +3,9 @@ import argparse, concurrent.futures, datetime as dt, gzip, hashlib, json, re, ti
 from pathlib import Path
 from decimal import Decimal
 from lxml import html
-from quality import validate_batch, review_batch
+from quality import validate_batch, review_batch, check_count
 import exchange
+import recent
 import bailian_market
 import domestic
 ROOT=Path(__file__).resolve().parents[1]
@@ -58,6 +59,7 @@ def openrouter(data):
   p=m.get('pricing',{});a,b=number(p.get('prompt')),number(p.get('completion'))
   if a is None or b is None:continue
   r=row('openrouter',m['id'],scale_price(a,1000000),scale_price(b,1000000), None if number(p.get('input_cache_read')) is None else scale_price(p['input_cache_read'],1000000))
+  r['listed_at']=m.get('created')
   r.update(context=m.get('context_length'),name=m.get('name'),conditions={k:v for k,v in p.items() if k not in ['prompt','completion','input_cache_read']},source='https://openrouter.ai/'+m['id']);result.append(r)
  return result
 
@@ -188,6 +190,7 @@ def deepinfra(body):
   # This API reports cents per token. Cached rate is a multiplier, not cents.
   cache_rate=number(p.get('rate_per_input_token_cached'))
   r=row('deepinfra',m['model_name'],scale_price(a,10000),scale_price(b,10000),None if cache_rate is None else scale_price(a,10000,cache_rate))
+  r['listed_at']=m.get('create_ts')
   r.update(source='https://deepinfra.com/'+m['model_name'],conditions=p,context=m.get('max_tokens'),notes='按官方模型 API 的美分/token换算为美元/百万 token；量化：'+str(m.get('quantization')));result.append(r)
  return result
 
@@ -254,6 +257,9 @@ def main(accepted=None):
  accepted=accepted or {}
  now=dt.datetime.now(dt.timezone.utc);stamp=now.strftime('%Y-%m-%dT%H-%M-%S.%fZ');rawdir=ROOT/'data/raw'/stamp;rawdir.mkdir(parents=True)
  previous=json.loads((ROOT/'data/latest.json').read_text()) if (ROOT/'data/latest.json').exists() else {'models':[]}
+ dates=recent.first_seen(ROOT,previous)
+ counts=previous.get('catalog_counts',{}).copy()
+ previous['models'].extend(previous.get('quarantined',[]))
  health_path=ROOT/'data/health.json'
  previous_health=json.loads(health_path.read_text()) if health_path.exists() else {'last_success_at':previous.get('collected_at')}
  exchange_rate,fx_status=exchange.update(ROOT,now,atomic_json)
@@ -291,7 +297,16 @@ def main(accepted=None):
    if key in accepted:
     if accepted[key]!=status['sha256']:raise ValueError('Reviewed source SHA-256 does not match current document')
     baseline=[];status['reviewed_sha256']=accepted[key]
-   parsed,warnings=review_batch(parsed,baseline)
+   parsed=validate_batch(parsed)
+   ids={r['id'] for r in parsed}
+   prior=counts.get(key)
+   if prior is None:
+    check_count(len(ids),{r['id']:r for r in baseline})
+   elif key not in accepted and prior>=10 and len(ids)<prior*.7:
+    raise ValueError('Quote count dropped more than 30%; review source structure')
+   counts[key]=len(ids)
+   status['catalog_count']=len(ids)
+   parsed,warnings=review_batch(parsed,[r for r in baseline if r['id'] in ids])
    if warnings:status['warnings']=warnings
    for r in parsed:
     if not r.get('stale'):r.update(observed_at=now.isoformat(),stale=False,evidence=dict(raw=status['raw'],sha256=status['sha256'],url=status['url']))
@@ -323,7 +338,16 @@ def main(accepted=None):
  official_pairs={(r['provider'],r['canonical']) for r in models if r['provenance']=='official' and not r.get('stale')}
  models=[r for r in models if r['provenance']=='official' or (r['provider'],r['canonical']) not in official_pairs]
  models=domestic.market_policy(models)
+ quarantined={r['id']:r for r in models if r.get('quality_issue') and r.get('stale')}
+ models=recent.select(models,dates,now)
  unique={r['id']:r for r in models};snapshot=dict(schema_version=1,collector_version='2.5.0',exchange_rate=exchange_rate,collected_at=now.isoformat(),models=list(unique.values()),sources=statuses)
+ snapshot.update(first_seen=dates,catalog_counts=counts,collector_version='2.6.0')
+ snapshot['quarantined']=[r for key,r in quarantined.items() if key not in unique]
+ for status in statuses:
+  if status['status']=='parsed' and status['provider']!='fx_ecb':
+   key=status['provider']
+   status['count']=sum((r['provenance']=='community' if key=='community' else
+                        r['provider']==key and r['provenance']=='official') for r in unique.values())
  saved=save_result(snapshot,stamp,previous_health)
  print(json.dumps({'models':len(unique),'sources':statuses},ensure_ascii=False))
  if any(s['status']=='failed' or s.get('warnings') for s in statuses):print('::warning::Prices quarantined or sources failed; inspect data/health.json')

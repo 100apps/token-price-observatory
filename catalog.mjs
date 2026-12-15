@@ -22,6 +22,7 @@ export function platformName(row){return names[row.provider]||row.platform}
 export function platformRank(provider){const i=order.indexOf(provider);return i<0?999:i}
 const key=s=>s.toLowerCase().replace(/[._]/g,'-');
 export function recommendationRank(row){
+ if(Number.isInteger(row.recent_rank))return row.recent_rank;
  const raw=row.model.toLowerCase();
  if(/:|stealth|experimental|legal|robotics/.test(raw))return Infinity;
  const id=key(raw.split('/').at(-1).replace(/^anthropic\./,''));
