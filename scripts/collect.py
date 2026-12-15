@@ -211,7 +211,7 @@ def siliconflow(body):
  return result
 
 def minimax(body):
- result=[];doc=html.fromstring(body)
+ result=[];doc=html.fromstring(body,parser=html.HTMLParser(encoding='utf-8'))
  for ti,t in enumerate(doc.xpath('//table')):
   g=grid(t)
   if not g or not ('输入价格' in ''.join(g[0]) and '输出价格' in ''.join(g[0]) and '缓存读取' in ''.join(g[0])):continue
@@ -280,7 +280,7 @@ def main(accepted=None):
   status=next(s for s in statuses if s['provider']==key)
   try:
    if payloads[key] is None:raise ValueError(status.get('error','fetch failed'))
-   parsed=parser(payloads[key])
+   parsed=parser(payloads[key],as_of=now) if key=='bailian' else parser(payloads[key])
    if key in domestic.DOMESTIC_HOSTS:parsed=domestic.market_policy(parsed)
    baseline=[r for r in previous['models'] if (r['provenance']=='community' if key=='community' else r['provider']==key and r['provenance']=='official')]
    # Chinese CNY quotes are a distinct billing catalogue; old USD history is retained.
@@ -309,7 +309,7 @@ def main(accepted=None):
       evidence=next((s for s in past['sources'] if s['provider']==key and s.get('raw')),None)
       if not evidence:continue
       raw=ROOT/evidence['raw'];body=gzip.decompress(raw.read_bytes()) if raw.name.endswith('.gz') else raw.read_bytes()
-      old=validate_batch(parser(body))
+      old=validate_batch(parser(body,as_of=dt.datetime.fromisoformat(evidence['fetched_at'])) if key=='bailian' else parser(body))
       for r in old:r.update(observed_at=evidence['fetched_at'])
       if old:
        status.update(fallback_observed_at=evidence['fetched_at'],fallback_raw=evidence['raw']);break

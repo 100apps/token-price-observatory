@@ -46,7 +46,8 @@ def unit_price(p,allow_batch_discount=False):
  if not n.is_finite() or n<0:raise ValueError('Invalid market token rate')
  return float(n)
 
-def parse(body):
+def parse(body,as_of=None):
+ as_of=as_of or dt.datetime.now(dt.timezone.utc)
  data=json.loads(body)
  if data.get('format')!='bailian-cli-public-v1':unwrap(data);raise ValueError('Expected complete paginated market capture')
  groups=[g for p in data['pages'] for g in unwrap(p)['list']]
@@ -55,7 +56,10 @@ def parse(body):
  batch_active='其最终费用为实时调用价格的 50%' in data.get('batch_chat_doc','') and '已结束' not in data.get('batch_chat_doc','')
  for group in groups:
   for m in group.get('items',[]):
-   if m.get('offlineAt'):continue
+   if m.get('offlineAt'):
+    try:offline=dt.datetime.fromisoformat(m['offlineAt'])
+    except (TypeError,ValueError):continue
+    if offline.tzinfo is None or offline<=as_of:continue
    modalities=m.get('modalities',m.get('inferenceMetadata',{}))
    if 'Text' not in modalities.get('output',modalities.get('response_modality',[])):continue
    ranges=m.get('multiPrices') or [{'rangeName':'无单独上下文阶梯','prices':m.get('prices',[])}]

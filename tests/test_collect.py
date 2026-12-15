@@ -82,6 +82,17 @@ class OfficialGoldenTest(unittest.TestCase):
   self.assertEqual((rows[1]['input'],rows[1]['output'],rows[1]['cache_read']),(1,4,.02))
 
 class QuarantineTest(unittest.TestCase):
+ def test_count_guard_ignores_prior_removals_but_keeps_outage_baseline(self):
+  from collect import row
+  from quality import review_batch
+  quotes=[row('openai',str(i),2,8) for i in range(32)]
+  previous,_=review_batch(quotes[:26],quotes)
+  previous,_=review_batch(quotes[:22],previous)
+  rows,warnings=review_batch(quotes[:22],previous)
+  self.assertEqual((len(rows),len(warnings)),(32,10))
+  with self.assertRaisesRegex(ValueError,'dropped'):
+   review_batch(quotes[:15],[{**r,'stale':True} for r in rows])
+
  def test_only_changed_or_missing_quote_is_quarantined(self):
   from collect import row
   from quality import review_batch

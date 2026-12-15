@@ -1,4 +1,4 @@
-import json,sys,unittest
+import datetime as dt,json,sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import bailian_market
@@ -15,6 +15,17 @@ class BailianMarketTest(unittest.TestCase):
 class PublicCatalogTest(unittest.TestCase):
  def data(self):return json.loads((Path(__file__).parent/'fixtures/bailian-public.json').read_text())
  def rows(self):return bailian_market.parse(json.dumps(self.data()))
+ def test_scheduled_retirement_uses_capture_time(self):
+  data=self.data()
+  for page in data['pages']:
+   for group in bailian_market.unwrap(page)['list']:
+    for item in group['items']:
+     item['offlineAt']='2027-03-01T10:00:00+08:00'
+  body=json.dumps(data)
+  cutoff=dt.datetime(2027,3,1,2,tzinfo=dt.timezone.utc)
+  self.assertTrue(bailian_market.parse(body,cutoff-dt.timedelta(seconds=1)))
+  self.assertEqual(bailian_market.parse(body,cutoff),[])
+  self.assertEqual(bailian_market.parse(body,cutoff+dt.timedelta(seconds=1)),[])
  def test_actual_deepseek_cli_market_rates_and_cache_not_usd(self):
   rs=[r for r in self.rows() if r['model']=='deepseek-v4.1-flash'];self.assertEqual(len(rs),2)
   self.assertEqual([(r['input'],r['output'],r['cache_read']) for r in rs],[(1,4,.1),(2,8,.2)]);self.assertTrue(all(r['currency']=='CNY' and not r['calculation_blocked'] for r in rs))

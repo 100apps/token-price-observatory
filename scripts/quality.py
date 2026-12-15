@@ -1,6 +1,14 @@
 """Fail closed for implausible data; do not auto-approve surprising price changes."""
 import math
 RATE_FIELDS=('input','output','cache_read')
+MISSING='Quote no longer parsed; archived until confirmed removed: '
+
+def check_count(current,previous):
+ # Archived removals were absent last time. Outage fallbacks and price
+ # quarantines still count, even though they too are marked stale.
+ count=sum(r.get('quality_issue')!=MISSING+key for key,r in previous.items())
+ if count>=10 and current<count*.7:raise ValueError('Quote count dropped more than 30%; review source structure')
+
 def validate_batch(rows,old=()):
  if not rows:raise ValueError('No prices parsed')
  seen={}
@@ -14,7 +22,7 @@ def validate_batch(rows,old=()):
   if r['id'] in seen and any(r[k]!=seen[r['id']][k] for k in RATE_FIELDS):raise ValueError('Conflicting duplicate quote: '+r['id'])
   seen[r['id']]=r
  previous={r['id']:r for r in old}
- if len(previous)>=10 and len(seen)<len(previous)*.7:raise ValueError('Quote count dropped more than 30%; review source structure')
+ check_count(len(seen),previous)
  for key,r in seen.items():
   before=previous.get(key)
   if not before:continue
@@ -29,7 +37,7 @@ def review_batch(rows,old=()):
  """Quarantine individual changed/missing quotes without blocking unrelated models."""
  rows=validate_batch(rows)
  previous={r['id']:r for r in old}
- if len(previous)>=10 and len(rows)<len(previous)*.7:raise ValueError('Quote count dropped more than 30%; review source structure')
+ check_count(len(rows),previous)
  result=[];warnings=[];present=set()
  for r in rows:
   present.add(r['id']);before=previous.get(r['id'])
@@ -39,6 +47,6 @@ def review_batch(rows,old=()):
   result.append(r)
  for key,r in previous.items():
   if key not in present:
-   issue='Quote no longer parsed; archived until confirmed removed: '+key
+   issue=MISSING+key
    warnings.append(issue);result.append({**r,'stale':True,'quality_issue':issue})
  return result,warnings
