@@ -20,6 +20,14 @@ class CollectTest(unittest.TestCase):
   rows=official_tables('openai',doc)
   self.assertEqual([(r['variant'],r['input'],r['output'],r['cache_read']) for r in rows],[('standard | Long',16.0,60.0,.8),('standard | Short',8.0,40.0,.4)])
 
+ def test_anthropic_prompt_length_is_in_quote_identity(self):
+  from collect import official_tables
+  doc='<table><tr><th>Name</th><th>Input</th><th>Output</th></tr><tr><td>Claude Haiku 5.5</td><td>$1 / MTok for prompts up to 100,000 tokens</td><td>$5 / MTok</td></tr><tr><td>Claude Haiku 5.5</td><td>$2 / MTok for prompts over 100,000 tokens</td><td>$8 / MTok</td></tr></table>'
+  rows=official_tables('anthropic',doc)
+  self.assertEqual(len(rows),2)
+  self.assertNotEqual(rows[0]['id'],rows[1]['id'])
+  self.assertIn('100,000',rows[0]['variant'])
+
  def test_labeled_band_missing_output_is_rejected(self):
   from collect import official_tables
   doc='<table><tr><th>Model</th><th>Input</th><th>Output</th></tr><tr><td>gpt-6.3-astra</td><td>Short $8.00 Long $16.00</td><td>Short $40.00</td></tr></table>'
