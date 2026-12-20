@@ -156,7 +156,7 @@ def official_tables(provider,body):
    if not bands:continue
    model=cells[mc]
    if provider=='anthropic':
-    m=re.match(r'Claude (Fable|Opus|Sonnet|Haiku|Mythos) (\\d+(?:\\.\\d+)?)',model)
+    m=re.match(r'Claude (Fable|Opus|Sonnet|Haiku|Mythos) (\d+(?:\.\d+)?)',model)
     if not m:continue
     model='claude-'+m[1].lower()+'-'+m[2].replace('.','-')
    cb=money_bands(cells[cachec]) if cachec is not None else {}
