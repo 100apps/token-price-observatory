@@ -14,6 +14,17 @@ class CollectTest(unittest.TestCase):
   self.assertEqual(len(rs),1);self.assertEqual(rs[0]['input'],2);self.assertEqual(rs[0]['cache_read'],0)
  def test_bailian_does_not_guess_when_html_changes(self):
   self.assertEqual(bailian('<html>not a pricing table</html>'),[])
+ def test_labeled_short_long_bands_are_separate(self):
+  from collect import official_tables
+  doc='<table><tr><th>Model</th><th>Input</th><th>Output</th><th>Cached input</th></tr><tr><td>gpt-6.3-astra</td><td>Short $8.00 Long $16.00</td><td>Short $40.00 Long $60.00</td><td>Short $0.40 Long $0.80</td></tr></table>'
+  rows=official_tables('openai',doc)
+  self.assertEqual([(r['variant'],r['input'],r['output'],r['cache_read']) for r in rows],[('standard | Long',16.0,60.0,.8),('standard | Short',8.0,40.0,.4)])
+
+ def test_labeled_band_missing_output_is_rejected(self):
+  from collect import official_tables
+  doc='<table><tr><th>Model</th><th>Input</th><th>Output</th></tr><tr><td>gpt-6.3-astra</td><td>Short $8.00 Long $16.00</td><td>Short $40.00</td></tr></table>'
+  self.assertEqual(official_tables('openai',doc),[])
+
 if __name__=='__main__':unittest.main()
 
 class OfficialPricingTest(unittest.TestCase):
