@@ -161,9 +161,11 @@ def official_tables(provider,body):
     model='claude-'+m[1].lower()+'-'+m[2].replace('.','-')
    cb=money_bands(cells[cachec]) if cachec is not None else {}
    conditions=dict(zip(headers,cells))
+   # Preserve prompt-length conditions so Anthropic “up to/over” rows do not collide.
+   context_note_base=re.sub(r'^\$[\d.]+(?:\s*/\s*MTok)?','',cells[ic]).strip()
    for band in sorted(bands):
     cache=cb.get(band)
-    context_note='' if band=='standard' else band
+    context_note=' | '.join(x for x in (context_note_base, '' if band=='standard' else band) if x)
     variant=table_variant+(' | '+context_note if context_note else '')
     rid=provider+':'+model+':'+variant
     r=row(provider,model,ib[band],ob[band],cache)
