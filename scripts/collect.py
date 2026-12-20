@@ -141,21 +141,34 @@ def official_tables(provider,body):
   table_variant=variant
   for cells in g[header_idx+1:]:
    if len(cells)<=max(ic,oc):continue
-   def money(v):
-    m=re.fullmatch(r'\$([\d.]+)(?:\s*/\s*MTok)?(?:for prompts (?:up to|over) [\d,]+ tokens)?',v)
-    return float(m[1]) if m else None
-   a,b=money(cells[ic]),money(cells[oc])
-   if a is None or b is None:continue
+   def money_bands(v):
+    # Current OpenAI cells use labeled pairs, e.g. “Short $8.00 Long $16.00”.
+    # Keep legacy scalar cells, but never collapse labeled bands.
+    pair=dict((k.title(),float(x)) for k,x in re.findall(r'\\b(Short|Long)\\s*\\$([\\d.]+)',v,re.I))
+    if pair:return pair
+    m=re.fullmatch(r'\\$([\\d.]+)(?:\\s*/\\s*MTok)?(?:for prompts (?:up to|over) [\\d,]+ tokens)?',v)
+    return {'standard':float(m[1])} if m else {}
+   ib,ob=money_bands(cells[ic]),money_bands(cells[oc])
+   labeled=any(k in ib or k in ob for k in ('Short','Long'))
+   # Missing or mismatched labeled bands are quarantined, never silently guessed.
+   if labeled and set(ib)!=set(ob):continue
+   bands=set(ib)&set(ob)
+   if not bands:continue
    model=cells[mc]
    if provider=='anthropic':
-    m=re.match(r'Claude (Fable|Opus|Sonnet|Haiku|Mythos) (\d+(?:\.\d+)?)',model)
+    m=re.match(r'Claude (Fable|Opus|Sonnet|Haiku|Mythos) (\\d+(?:\\.\\d+)?)',model)
     if not m:continue
     model='claude-'+m[1].lower()+'-'+m[2].replace('.','-')
-   cache=money(cells[cachec]) if cachec is not None else None
-   context_note=re.sub(r'^\$[\d.]+(?:\s*/\s*MTok)?','',cells[ic]).strip()
-   variant=table_variant+(' | '+context_note if context_note else '')
-   r=row(provider,model,a,b,cache);r.update(variant=variant,id=provider+':'+model+':'+variant,conditions=dict(zip(headers,cells)),notes='官方表格直采；单次上下文、缓存写入与服务等级条件见详情。附加费用未计入。')
-   result.append(r)
+   cb=money_bands(cells[cachec]) if cachec is not None else {}
+   conditions=dict(zip(headers,cells))
+   for band in sorted(bands):
+    cache=cb.get(band)
+    context_note='' if band=='standard' else band
+    variant=table_variant+(' | '+context_note if context_note else '')
+    rid=provider+':'+model+':'+variant
+    r=row(provider,model,ib[band],ob[band],cache)
+    r.update(variant=variant,id=rid,conditions=conditions,notes='官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。')
+    result.append(r)
  return result
 
 def deepseek(body):
