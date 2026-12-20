@@ -144,9 +144,9 @@ def official_tables(provider,body):
    def money_bands(v):
     # Current OpenAI cells use labeled pairs, e.g. “Short $8.00 Long $16.00”.
     # Keep legacy scalar cells, but never collapse labeled bands.
-    pair=dict((k.title(),float(x)) for k,x in re.findall(r'\\b(Short|Long)\\s*\\$([\\d.]+)',v,re.I))
+    pair=dict((k.title(),float(x)) for k,x in re.findall(r'\b(Short|Long)\s*\$([\d.]+)',v,re.I))
     if pair:return pair
-    m=re.fullmatch(r'\\$([\\d.]+)(?:\\s*/\\s*MTok)?(?:for prompts (?:up to|over) [\\d,]+ tokens)?',v)
+    m=re.fullmatch(r'\$([\d.]+)(?:\s*/\s*MTok)?(?:for prompts (?:up to|over) [\d,]+ tokens)?',v)
     return {'standard':float(m[1])} if m else {}
    ib,ob=money_bands(cells[ic]),money_bands(cells[oc])
    labeled=any(k in ib or k in ob for k in ('Short','Long'))
