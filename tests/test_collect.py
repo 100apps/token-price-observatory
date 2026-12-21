@@ -27,6 +27,17 @@ class CollectTest(unittest.TestCase):
   self.assertEqual(len(rows),2)
   self.assertNotEqual(rows[0]['id'],rows[1]['id'])
   self.assertIn('100,000',rows[0]['variant'])
+  self.assertEqual([(r['input'],r['output']) for r in rows],[(1,5),(2,8)])
+  glued=official_tables('anthropic',doc.replace('MTok for prompts','MTokfor prompts'))
+  self.assertEqual(glued, [{**r,'conditions':{**r['conditions'],'Input':r['conditions']['Input'].replace('MTok for prompts','MTokfor prompts')}} for r in rows])
+
+ def test_openai_band_identity_does_not_depend_on_rates(self):
+  from collect import official_tables
+  doc='<table><tr><th>Model</th><th>Input</th><th>Output</th></tr><tr><td>gpt-6.3-astra</td><td>Short $8.00 Long $16.00</td><td>Short $40.00 Long $60.00</td></tr></table>'
+  a=official_tables('openai',doc)
+  b=official_tables('openai',doc.replace('$8.00','$9.00'))
+  self.assertEqual([r['id'] for r in a],[r['id'] for r in b])
+  self.assertEqual([r['input'] for r in b],[16,9])
 
  def test_labeled_band_missing_output_is_rejected(self):
   from collect import official_tables

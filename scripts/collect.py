@@ -146,7 +146,7 @@ def official_tables(provider,body):
     # Keep legacy scalar cells, but never collapse labeled bands.
     pair=dict((k.title(),float(x)) for k,x in re.findall(r'\b(Short|Long)\s*\$([\d.]+)',v,re.I))
     if pair:return pair
-    m=re.fullmatch(r'\$([\d.]+)(?:\s*/\s*MTok)?(?:for prompts (?:up to|over) [\d,]+ tokens)?',v)
+    m=re.fullmatch(r'\$([\d.]+)(?:\s*/\s*MTok)?(?:\s*for prompts (?:up to|over) [\d,]+ tokens)?',v)
     return {'standard':float(m[1])} if m else {}
    ib,ob=money_bands(cells[ic]),money_bands(cells[oc])
    labeled=any(k in ib or k in ob for k in ('Short','Long'))
@@ -162,7 +162,7 @@ def official_tables(provider,body):
    cb=money_bands(cells[cachec]) if cachec is not None else {}
    conditions=dict(zip(headers,cells))
    # Preserve prompt-length conditions so Anthropic “up to/over” rows do not collide.
-   context_note_base=re.sub(r'^\$[\d.]+(?:\s*/\s*MTok)?','',cells[ic]).strip()
+   context_note_base=re.sub(r'^\$[\d.]+(?:\s*/\s*MTok)?','',cells[ic]).strip() if not labeled else ''
    for band in sorted(bands):
     cache=cb.get(band)
     context_note=' | '.join(x for x in (context_note_base, '' if band=='standard' else band) if x)
