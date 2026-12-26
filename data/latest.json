@@ -11,15 +11,43 @@
     "method": "ECB CNY per EUR / USD per EUR",
     "eur_usd": "1.0695",
     "eur_cny": "7.1433",
-    "observed_at": "2026-12-25T09:07:16.199559+00:00",
+    "observed_at": "2026-12-26T08:44:52.043919+00:00",
     "stale": false,
     "evidence": {
       "raw": "data/raw/33/33d4e03b5c2e54fa3cbaad1485a28803a066e08fec57d1f711b720ff32c43811.xml.gz",
       "sha256": "33d4e03b5c2e54fa3cbaad1485a28803a066e08fec57d1f711b720ff32c43811"
     }
   },
-  "collected_at": "2026-12-25T09:07:16.199559+00:00",
+  "collected_at": "2026-12-26T08:44:52.043919+00:00",
   "models": [
+    {
+      "id": "openrouter:moonshotai/kimi-k3.2-flash:standard",
+      "provider": "openrouter",
+      "platform": "OpenRouter",
+      "model": "moonshotai/kimi-k3.2-flash",
+      "canonical": "kimi-k3.2-flash",
+      "currency": "USD",
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.006,
+      "source": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "provenance": "official",
+      "variant": "standard",
+      "listed_at": 1798207066,
+      "context": 1048576,
+      "name": "MoonshotAI: Kimi K3.2 Flash",
+      "conditions": {},
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
+      "stale": false,
+      "evidence": {
+        "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+        "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "pricing_market": "international",
+      "market_label": "海外平台报价",
+      "recent_rank": 0
+    },
     {
       "id": "openrouter:tencent/hy4.1-flash:standard",
       "provider": "openrouter",
@@ -37,16 +65,44 @@
       "context": 1048576,
       "name": "Tencent: Hy4.1 flash",
       "conditions": {},
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-        "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
+        "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+        "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
         "url": "https://openrouter.ai/api/v1/models"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 0
+      "recent_rank": 1
+    },
+    {
+      "id": "openrouter:tencent/hy4.1-flash:tee:standard",
+      "provider": "openrouter",
+      "platform": "OpenRouter",
+      "model": "tencent/hy4.1-flash:tee",
+      "canonical": "hy4.1-flash:tee",
+      "currency": "USD",
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.015,
+      "source": "https://openrouter.ai/tencent/hy4.1-flash:tee",
+      "provenance": "official",
+      "variant": "standard",
+      "listed_at": 1798084902,
+      "context": 1048576,
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "conditions": {},
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
+      "stale": false,
+      "evidence": {
+        "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+        "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "pricing_market": "international",
+      "market_label": "海外平台报价",
+      "recent_rank": 2
     },
     {
       "id": "openrouter:openai/gpt-6.2-cyber:standard",
@@ -76,16 +132,16 @@
           }
         ]
       },
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-        "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
+        "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+        "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
         "url": "https://openrouter.ai/api/v1/models"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 1
+      "recent_rank": 3
     },
     {
       "id": "openrouter:anthropic/claude-opus-5.6:standard",
@@ -108,16 +164,16 @@
         "input_cache_write": "0.000005",
         "input_cache_write_1h": "0.000008"
       },
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-        "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
+        "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+        "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
         "url": "https://openrouter.ai/api/v1/models"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 2
+      "recent_rank": 4
     },
     {
       "id": "openrouter:anthropic/claude-opus-5.6:batch:standard",
@@ -140,75 +196,11 @@
         "input_cache_write": "0.0000025",
         "input_cache_write_1h": "0.000004"
       },
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-        "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
-        "url": "https://openrouter.ai/api/v1/models"
-      },
-      "pricing_market": "international",
-      "market_label": "海外平台报价",
-      "recent_rank": 3
-    },
-    {
-      "id": "openrouter:anthropic/claude-sonnet-5.6:standard",
-      "provider": "openrouter",
-      "platform": "OpenRouter",
-      "model": "anthropic/claude-sonnet-5.6",
-      "canonical": "claude-sonnet-5.6",
-      "currency": "USD",
-      "input": 2.0,
-      "output": 10.0,
-      "cache_read": 0.1,
-      "source": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
-      "provenance": "official",
-      "variant": "standard",
-      "listed_at": 1797877358,
-      "context": 1000000,
-      "name": "Anthropic: Claude Sonnet 5.6",
-      "conditions": {
-        "web_search": "0.01",
-        "input_cache_write": "0.0000025",
-        "input_cache_write_1h": "0.000004"
-      },
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
-      "stale": false,
-      "evidence": {
-        "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-        "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
-        "url": "https://openrouter.ai/api/v1/models"
-      },
-      "pricing_market": "international",
-      "market_label": "海外平台报价",
-      "recent_rank": 4
-    },
-    {
-      "id": "openrouter:anthropic/claude-sonnet-5.6:batch:standard",
-      "provider": "openrouter",
-      "platform": "OpenRouter",
-      "model": "anthropic/claude-sonnet-5.6:batch",
-      "canonical": "claude-sonnet-5.6:batch",
-      "currency": "USD",
-      "input": 1.0,
-      "output": 5.0,
-      "cache_read": 0.05,
-      "source": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
-      "provenance": "official",
-      "variant": "standard",
-      "listed_at": 1797877358,
-      "context": 1000000,
-      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
-      "conditions": {
-        "web_search": "0.01",
-        "input_cache_write": "0.00000125",
-        "input_cache_write_1h": "0.000002"
-      },
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
-      "stale": false,
-      "evidence": {
-        "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-        "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
+        "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+        "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
         "url": "https://openrouter.ai/api/v1/models"
       },
       "pricing_market": "international",
@@ -268,11 +260,11 @@
       "listed_at": "2026-12-16T03:35:29.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 0
@@ -339,11 +331,11 @@
       "listed_at": "2026-12-15T01:39:31.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 1
@@ -410,11 +402,11 @@
       "listed_at": "2026-12-15T01:39:31.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 1
@@ -472,11 +464,11 @@
       "listed_at": "2026-12-08T03:43:10.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 2
@@ -543,11 +535,11 @@
       "listed_at": "2026-12-04T11:00:00.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 3
@@ -605,11 +597,11 @@
       "listed_at": "2026-12-04T02:18:46.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 4
@@ -739,11 +731,11 @@
       "listed_at": "2026-12-04T02:00:00.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 5
@@ -873,11 +865,11 @@
       "listed_at": "2026-12-04T02:00:00.000+00:00",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-        "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
+        "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+        "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
         "url": "https://bailian.console.aliyun.com/cn-beijing/model/market"
       },
       "recent_rank": 5
@@ -903,11 +895,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 0
@@ -933,11 +925,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 0
@@ -963,11 +955,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 1
@@ -993,11 +985,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 2
@@ -1023,11 +1015,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 3
@@ -1053,11 +1045,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 3
@@ -1083,11 +1075,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 4
@@ -1113,11 +1105,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 4
@@ -1143,11 +1135,11 @@
       "notes": "官网价格页面直采；费用时段与上下文范围见条件。时区未自动推断，请核对官网。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-        "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
+        "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+        "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
         "url": "https://siliconflow.cn/pricing"
       },
       "recent_rank": 5
@@ -1173,11 +1165,11 @@
       ],
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/9a/9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b.html.gz",
-        "sha256": "9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b",
+        "raw": "data/raw/b9/b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21.html.gz",
+        "sha256": "b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21",
         "url": "https://platform.minimax.cn/docs/pricing/overview"
       },
       "recent_rank": 0
@@ -1203,11 +1195,11 @@
       ],
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/9a/9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b.html.gz",
-        "sha256": "9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b",
+        "raw": "data/raw/b9/b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21.html.gz",
+        "sha256": "b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21",
         "url": "https://platform.minimax.cn/docs/pricing/overview"
       },
       "recent_rank": 1
@@ -1233,11 +1225,11 @@
       ],
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/9a/9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b.html.gz",
-        "sha256": "9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b",
+        "raw": "data/raw/b9/b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21.html.gz",
+        "sha256": "b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21",
         "url": "https://platform.minimax.cn/docs/pricing/overview"
       },
       "recent_rank": 2
@@ -1263,11 +1255,11 @@
       ],
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/9a/9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b.html.gz",
-        "sha256": "9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b",
+        "raw": "data/raw/b9/b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21.html.gz",
+        "sha256": "b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21",
         "url": "https://platform.minimax.cn/docs/pricing/overview"
       },
       "recent_rank": 3
@@ -1294,11 +1286,11 @@
       "notes": "国内官网人民币目录；缓存写入、存储和工具调用不包含在三指标估算内。K3 写入 5min/1h 费率见条件；缓存命中不重复收写入费。K2 系列仅面向已有用户，按官方下线公告选择。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/f2/f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865.html.gz",
-        "sha256": "f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865",
+        "raw": "data/raw/33/33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd.html.gz",
+        "sha256": "33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd",
         "url": "https://platform.kimi.com/docs/pricing/chat"
       },
       "recent_rank": 0
@@ -1325,11 +1317,11 @@
       "notes": "国内官网人民币目录；缓存写入、存储和工具调用不包含在三指标估算内。K3 写入 5min/1h 费率见条件；缓存命中不重复收写入费。K2 系列仅面向已有用户，按官方下线公告选择。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/f2/f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865.html.gz",
-        "sha256": "f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865",
+        "raw": "data/raw/33/33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd.html.gz",
+        "sha256": "33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd",
         "url": "https://platform.kimi.com/docs/pricing/chat"
       },
       "recent_rank": 1
@@ -1356,11 +1348,11 @@
       "notes": "国内官网人民币目录；缓存写入、存储和工具调用不包含在三指标估算内。K3 写入 5min/1h 费率见条件；缓存命中不重复收写入费。K2 系列仅面向已有用户，按官方下线公告选择。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/f2/f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865.html.gz",
-        "sha256": "f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865",
+        "raw": "data/raw/33/33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd.html.gz",
+        "sha256": "33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd",
         "url": "https://platform.kimi.com/docs/pricing/chat"
       },
       "recent_rank": 2
@@ -1387,11 +1379,11 @@
       "notes": "国内官网人民币目录；缓存写入、存储和工具调用不包含在三指标估算内。K3 写入 5min/1h 费率见条件；缓存命中不重复收写入费。K2 系列仅面向已有用户，按官方下线公告选择。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/f2/f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865.html.gz",
-        "sha256": "f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865",
+        "raw": "data/raw/33/33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd.html.gz",
+        "sha256": "33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd",
         "url": "https://platform.kimi.com/docs/pricing/chat"
       },
       "recent_rank": 3
@@ -1435,7 +1427,7 @@
       "cache_supported": true,
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
         "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
@@ -1483,7 +1475,7 @@
       "cache_supported": true,
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
         "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
@@ -1531,7 +1523,7 @@
       "cache_supported": true,
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
         "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
@@ -1579,7 +1571,7 @@
       "cache_supported": true,
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
         "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
@@ -1625,7 +1617,7 @@
       "cache_supported": true,
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
         "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
@@ -1671,7 +1663,7 @@
       "cache_supported": true,
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
         "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
@@ -1702,11 +1694,11 @@
       "notes": "(2) 空闲时段价格为高峰时段价格的一半。北京时间周一至周五（不含中国法定节假日）9:00 - 12:00、14:00 - 18:00 为高峰时段；其余时段，包括周末及中国法定节假日全天均为空闲时段。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/d8/d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f.md.gz",
-        "sha256": "d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f",
+        "raw": "data/raw/d4/d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f.md.gz",
+        "sha256": "d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f",
         "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
       },
       "recent_rank": 0
@@ -1733,11 +1725,11 @@
       "notes": "(2) 空闲时段价格为高峰时段价格的一半。北京时间周一至周五（不含中国法定节假日）9:00 - 12:00、14:00 - 18:00 为高峰时段；其余时段，包括周末及中国法定节假日全天均为空闲时段。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/d8/d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f.md.gz",
-        "sha256": "d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f",
+        "raw": "data/raw/d4/d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f.md.gz",
+        "sha256": "d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f",
         "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
       },
       "recent_rank": 0
@@ -1764,11 +1756,11 @@
       "notes": "(2) 空闲时段价格为高峰时段价格的一半。北京时间周一至周五（不含中国法定节假日）9:00 - 12:00、14:00 - 18:00 为高峰时段；其余时段，包括周末及中国法定节假日全天均为空闲时段。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/d8/d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f.md.gz",
-        "sha256": "d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f",
+        "raw": "data/raw/d4/d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f.md.gz",
+        "sha256": "d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f",
         "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
       },
       "recent_rank": 1
@@ -1795,14 +1787,58 @@
       "notes": "(2) 空闲时段价格为高峰时段价格的一半。北京时间周一至周五（不含中国法定节假日）9:00 - 12:00、14:00 - 18:00 为高峰时段；其余时段，包括周末及中国法定节假日全天均为空闲时段。",
       "pricing_market": "cn",
       "market_label": "中国大陆报价",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/d8/d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f.md.gz",
-        "sha256": "d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f",
+        "raw": "data/raw/d4/d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f.md.gz",
+        "sha256": "d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f",
         "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md"
       },
       "recent_rank": 1
+    },
+    {
+      "id": "deepinfra:inclusionAI/Ling-3.3-flash:standard",
+      "provider": "deepinfra",
+      "platform": "deepinfra",
+      "model": "inclusionAI/Ling-3.3-flash",
+      "canonical": "ling-3.3-flash",
+      "currency": "USD",
+      "input": 0.3,
+      "output": 0.9,
+      "cache_read": 0.06,
+      "source": "https://deepinfra.com/inclusionAI/Ling-3.3-flash",
+      "provenance": "official",
+      "variant": "standard",
+      "listed_at": "2026-12-24T14:54:27+00:00",
+      "conditions": {
+        "discount": null,
+        "discount_ends_at": null,
+        "short": null,
+        "full": null,
+        "table": null,
+        "type": "tokens",
+        "cents_per_input_token": 3e-05,
+        "cents_per_output_token": 9e-05,
+        "rate_per_input_token_cached": 0.2,
+        "rate_per_input_token_cache_write": null,
+        "rate_per_service_tier_priority": null,
+        "rate_per_service_tier_flex": null,
+        "service_tier_flex_prices": null,
+        "rate_per_explicit_cache_write_token": null,
+        "explicit_cache_granularity_tokens": null
+      },
+      "context": 262144,
+      "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
+      "stale": false,
+      "evidence": {
+        "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+        "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "pricing_market": "international",
+      "market_label": "海外平台报价",
+      "recent_rank": 0
     },
     {
       "id": "deepinfra:tencent/Hy4.1-flash:standard",
@@ -1837,16 +1873,16 @@
       },
       "context": 1048576,
       "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-        "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
+        "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+        "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
         "url": "https://api.deepinfra.com/models/list"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 0
+      "recent_rank": 1
     },
     {
       "id": "deepinfra:zai-org/GLM-5.4:standard",
@@ -1881,16 +1917,16 @@
       },
       "context": 1000000,
       "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-        "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
+        "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+        "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
         "url": "https://api.deepinfra.com/models/list"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 1
+      "recent_rank": 2
     },
     {
       "id": "deepinfra:meta-models/Muse-Glimmer-1.5-30B:standard",
@@ -1925,16 +1961,16 @@
       },
       "context": 1048576,
       "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-        "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
+        "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+        "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
         "url": "https://api.deepinfra.com/models/list"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 2
+      "recent_rank": 3
     },
     {
       "id": "deepinfra:inclusionAI/Ling-3.2-flash:standard",
@@ -1969,16 +2005,16 @@
       },
       "context": 262144,
       "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-        "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
+        "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+        "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
         "url": "https://api.deepinfra.com/models/list"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 3
+      "recent_rank": 4
     },
     {
       "id": "deepinfra:Qwen/Qwen4-35B-A3B:standard",
@@ -2013,55 +2049,11 @@
       },
       "context": 1048576,
       "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-        "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
-        "url": "https://api.deepinfra.com/models/list"
-      },
-      "pricing_market": "international",
-      "market_label": "海外平台报价",
-      "recent_rank": 4
-    },
-    {
-      "id": "deepinfra:thinkingmachines/Inkling-2-Mini:standard",
-      "provider": "deepinfra",
-      "platform": "deepinfra",
-      "model": "thinkingmachines/Inkling-2-Mini",
-      "canonical": "inkling-2-mini",
-      "currency": "USD",
-      "input": 0.075,
-      "output": 0.3,
-      "cache_read": 0.015,
-      "source": "https://deepinfra.com/thinkingmachines/Inkling-2-Mini",
-      "provenance": "official",
-      "variant": "standard",
-      "listed_at": "2026-11-24T11:42:19+00:00",
-      "conditions": {
-        "discount": null,
-        "discount_ends_at": null,
-        "short": null,
-        "full": null,
-        "table": null,
-        "type": "tokens",
-        "cents_per_input_token": 7.5e-06,
-        "cents_per_output_token": 3e-05,
-        "rate_per_input_token_cached": 0.2,
-        "rate_per_input_token_cache_write": null,
-        "rate_per_service_tier_priority": null,
-        "rate_per_service_tier_flex": null,
-        "service_tier_flex_prices": null,
-        "rate_per_explicit_cache_write_token": null,
-        "explicit_cache_granularity_tokens": null
-      },
-      "context": 1048576,
-      "notes": "按官方模型 API 的美分/token换算为美元/百万 token；量化：fp4",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
-      "stale": false,
-      "evidence": {
-        "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-        "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
+        "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+        "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
         "url": "https://api.deepinfra.com/models/list"
       },
       "pricing_market": "international",
@@ -2091,11 +2083,11 @@
         "12h write": "Short $100.00 Long $200.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2125,11 +2117,11 @@
         "12h write": "Short $100.00 Long $200.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2159,11 +2151,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2193,11 +2185,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2227,11 +2219,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2261,11 +2253,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2293,11 +2285,11 @@
         "Cached input": "Short $0.80 Long $1.60"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2325,11 +2317,11 @@
         "Cached input": "Short $0.80 Long $1.60"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2359,11 +2351,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2393,11 +2385,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2425,11 +2417,11 @@
         "Cached input": "Short $0.80 Long $1.60"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2457,11 +2449,11 @@
         "Cached input": "Short $0.80 Long $1.60"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2490,11 +2482,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2523,11 +2515,11 @@
         "12h write": "Short $20.00 Long $40.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2556,11 +2548,11 @@
         "12h write": "Short $40.00 Long $80.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2589,11 +2581,11 @@
         "12h write": "Short $40.00 Long $80.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2622,11 +2614,11 @@
         "12h write": "Short $10.00 Long $20.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2655,11 +2647,11 @@
         "12h write": "Short $10.00 Long $20.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2688,11 +2680,11 @@
         "12h write": "Short $5.00 Long $10.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2721,11 +2713,11 @@
         "12h write": "Short $5.00 Long $10.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2754,11 +2746,11 @@
         "12h write": "Short $10.00 Long $20.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2787,11 +2779,11 @@
         "12h write": "Short $10.00 Long $20.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2820,11 +2812,11 @@
         "12h write": "Short $15.00 Long $30.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2853,11 +2845,11 @@
         "12h write": "Short $15.00 Long $30.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2886,11 +2878,11 @@
         "12h write": "Short $2.50 Long $5.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2919,11 +2911,11 @@
         "12h write": "Short $2.50 Long $5.00"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-        "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
+        "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+        "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
         "url": "https://developers.openai.com/api/docs/pricing"
       },
       "pricing_market": "international",
@@ -2952,11 +2944,11 @@
         "Hits and refreshes": "$0.20 / MTok"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-        "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
+        "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+        "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "pricing_market": "international",
@@ -2985,11 +2977,11 @@
         "Hits and refreshes": "$0.10 / MTok"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-        "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
+        "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+        "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "pricing_market": "international",
@@ -3018,11 +3010,11 @@
         "Hits and refreshes": "$0.20 / MTok"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-        "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
+        "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+        "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "pricing_market": "international",
@@ -3051,11 +3043,11 @@
         "Hits and refreshes": "$0.20 / MTok"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-        "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
+        "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+        "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "pricing_market": "international",
@@ -3084,11 +3076,11 @@
         "Hits and refreshes": "$1.50 / MTok"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-        "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
+        "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+        "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "pricing_market": "international",
@@ -3117,11 +3109,11 @@
         "Hits and refreshes": "$1.50 / MTok"
       },
       "notes": "官方表格直采；上下文档位、缓存写入与服务等级条件见详情。附加费用未计入。",
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-        "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
+        "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+        "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
         "url": "https://platform.claude.com/docs/en/about-claude/pricing"
       },
       "pricing_market": "international",
@@ -3153,11 +3145,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 200000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3194,11 +3186,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3230,11 +3222,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3266,11 +3258,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3302,11 +3294,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3338,11 +3330,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3392,11 +3384,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 922000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3436,11 +3428,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 922000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3480,11 +3472,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 922000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3524,11 +3516,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 922000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3559,11 +3551,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 128000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3593,16 +3585,51 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 128000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
       "recent_rank": 5
+    },
+    {
+      "id": "fireworks_ai:fireworks_ai/accounts/fireworks/models/hy4p1-flash:standard",
+      "provider": "fireworks_ai",
+      "platform": "fireworks_ai",
+      "model": "fireworks_ai/accounts/fireworks/models/hy4p1-flash",
+      "canonical": "hy4p1-flash",
+      "currency": "USD",
+      "input": 0.07,
+      "output": 0.281,
+      "cache_read": 0.003,
+      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+      "provenance": "community",
+      "variant": "standard",
+      "catalog": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+      "conditions": {
+        "cache_read_input_token_cost": 3e-09,
+        "cache_read_input_token_cost_priority": 3.75e-09,
+        "input_cost_per_token": 7e-08,
+        "input_cost_per_token_priority": 8.75e-08,
+        "output_cost_per_token": 2.81e-07,
+        "output_cost_per_token_priority": 3.5125e-07
+      },
+      "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
+      "context": 524288,
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
+      "stale": false,
+      "evidence": {
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
+        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
+      },
+      "pricing_market": "international",
+      "market_label": "海外平台报价",
+      "recent_rank": 0
     },
     {
       "id": "fireworks_ai:fireworks_ai/accounts/fireworks/models/glm-5p4:standard",
@@ -3628,16 +3655,16 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 0
+      "recent_rank": 1
     },
     {
       "id": "fireworks_ai:fireworks_ai/accounts/fireworks/models/ultramarine-1-flash:standard",
@@ -3663,16 +3690,16 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 1
+      "recent_rank": 2
     },
     {
       "id": "fireworks_ai:fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot:standard",
@@ -3695,16 +3722,16 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 2
+      "recent_rank": 3
     },
     {
       "id": "fireworks_ai:fireworks_ai/accounts/fireworks/models/minimax-m4:standard",
@@ -3730,16 +3757,16 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
       "market_label": "海外平台报价",
-      "recent_rank": 3
+      "recent_rank": 4
     },
     {
       "id": "fireworks_ai:fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot:standard",
@@ -3762,43 +3789,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
-        "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
-      },
-      "pricing_market": "international",
-      "market_label": "海外平台报价",
-      "recent_rank": 4
-    },
-    {
-      "id": "fireworks_ai:fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot:standard",
-      "provider": "fireworks_ai",
-      "platform": "fireworks_ai",
-      "model": "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
-      "canonical": "deepseek-v4p1-flash-1214-us-spot",
-      "currency": "USD",
-      "input": 0.09375,
-      "output": 0.375,
-      "cache_read": 0.001875,
-      "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
-      "provenance": "community",
-      "variant": "standard",
-      "catalog": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
-      "conditions": {
-        "cache_read_input_token_cost": 1.875e-09,
-        "input_cost_per_token": 9.375e-08,
-        "output_cost_per_token": 3.75e-07
-      },
-      "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
-      "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
-      "stale": false,
-      "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3842,11 +3837,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3874,11 +3869,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3910,11 +3905,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -3958,11 +3953,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4006,11 +4001,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4062,11 +4057,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 131072,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4097,11 +4092,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4132,11 +4127,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4167,11 +4162,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4202,11 +4197,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4237,11 +4232,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4272,11 +4267,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4304,11 +4299,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4336,11 +4331,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4368,11 +4363,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4400,11 +4395,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4432,11 +4427,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4464,11 +4459,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1048576,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4506,11 +4501,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 500000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4548,11 +4543,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 500000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4590,11 +4585,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4632,11 +4627,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4674,11 +4669,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4716,11 +4711,11 @@
       },
       "notes": "社区目录报价，官方页面已另行归档，未逐项自动核验。阶梯/Batch/Flex/优先级等条件见详情，不自动套用。",
       "context": 1000000,
-      "observed_at": "2026-12-25T09:07:16.199559+00:00",
+      "observed_at": "2026-12-26T08:44:52.043919+00:00",
       "stale": false,
       "evidence": {
-        "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-        "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
+        "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+        "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
         "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json"
       },
       "pricing_market": "international",
@@ -4732,11 +4727,11 @@
     {
       "provider": "fx_ecb",
       "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-      "attempted_at": "2026-12-25T09:07:16.199559+00:00",
+      "attempted_at": "2026-12-26T08:44:52.043919+00:00",
       "raw": "data/raw/33/33d4e03b5c2e54fa3cbaad1485a28803a066e08fec57d1f711b720ff32c43811.xml.gz",
       "sha256": "33d4e03b5c2e54fa3cbaad1485a28803a066e08fec57d1f711b720ff32c43811",
       "status": "parsed",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "count": 1
     },
     {
@@ -4744,10 +4739,10 @@
       "url": "https://openrouter.ai/api/v1/models",
       "final_url": "https://openrouter.ai/api/v1/models",
       "status": "parsed",
-      "sha256": "ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc",
-      "raw": "data/raw/ca/ca18c3b7dbabd82e788ce4a893dd8996321cc34aedd6a248ecfcd971c39bf8bc.json.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
-      "catalog_count": 480,
+      "sha256": "28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272",
+      "raw": "data/raw/28/28a72b889ce3360d371322075857a8a4fad1a4acdf5a20403df193591716f272.json.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
+      "catalog_count": 482,
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: openrouter:deepseek/deepseek-v4.1-flash-1214:tee:standard / input",
         "Price changed over 50% or crossed zero; manual review required: openrouter:inclusionai/lingsante-3.1-air-vl:standard / input",
@@ -4800,9 +4795,9 @@
       "url": "https://bailian.console.aliyun.com/cn-beijing/model/market",
       "final_url": "https://bailian-cs.console.aliyun.com/cli/api.json?action=BroadScopeAspnGateway&product=sfm_bailian&api=zeldaHttp.dashscopeModel.%2Fzelda%2Fapi%2Fv1%2FmodelCenter%2FlistFoundationModels",
       "status": "parsed",
-      "sha256": "5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd",
-      "raw": "data/raw/50/5014c9ff638ac2b730e782c3b0ad7f23ffa9969cf887c345d94fe7762831dbdd.json.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb",
+      "raw": "data/raw/08/087b0cd396c61e2d8aa020a4456917863c20b0d8cc38656032e2703b762587cb.json.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 246,
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: bailian:market:c670307e6e1f03ab18 / cache_read",
@@ -4817,19 +4812,19 @@
       "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "final_url": "https://help.aliyun.com/zh/model-studio/model-pricing",
       "status": "archived",
-      "sha256": "f9b13570356dfc68d43bcd9477afd278e96bd3e7eaaa7b0c831a13dc24fe7b67",
-      "raw": "data/raw/f9/f9b13570356dfc68d43bcd9477afd278e96bd3e7eaaa7b0c831a13dc24fe7b67.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "e844c997d7fc13db74661d193634444f3fc818c50d9f4375344c1b0c5631d56c",
+      "raw": "data/raw/e8/e844c997d7fc13db74661d193634444f3fc818c50d9f4375344c1b0c5631d56c.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "community",
       "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "final_url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
       "status": "parsed",
-      "sha256": "e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa",
-      "raw": "data/raw/e6/e6aa6dd439106dd31cc2fe4d4dcec97c0937f0bbf0b4e3774a1798634620ebaa.json.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
-      "catalog_count": 1147,
+      "sha256": "a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d",
+      "raw": "data/raw/a1/a14fc9ca64bece16d5d71c440041e8af4e6cb982b397cfc09ae40c562fa1b40d.json.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
+      "catalog_count": 1148,
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: gemini:gemini/gemini-4-carbon:standard / input",
         "Price changed over 50% or crossed zero; manual review required: fireworks_ai:fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex:standard / output",
@@ -4843,9 +4838,9 @@
       "url": "https://developers.openai.com/api/docs/pricing",
       "final_url": "https://developers.openai.com/api/docs/pricing",
       "status": "parsed",
-      "sha256": "30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca",
-      "raw": "data/raw/30/30e67373744fc467fe44cd6062574ed213b717e89d30a37bd322a8684b14b9ca.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a",
+      "raw": "data/raw/9f/9f6398214ff4dca0ac1dcca49e75fd159952ade92e2e0ac3bbd6fffcaf3cc25a.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 45,
       "count": 26
     },
@@ -4854,9 +4849,9 @@
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "final_url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "status": "parsed",
-      "sha256": "72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6",
-      "raw": "data/raw/72/72bdd4d7f514d2a95c373805d04e1f2404b878945889e1291ff1f19d131cacd6.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53",
+      "raw": "data/raw/29/29aea318bc48bc706ed9b9717e0865b69222cd24e1d8e4cb820e2f0c2de7ba53.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 24,
       "count": 6
     },
@@ -4865,18 +4860,18 @@
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "final_url": "https://aistudio.google.com/docs/pricing",
       "status": "archived",
-      "sha256": "f7b961ab30123462f71f12012ae6f78aab8af675320c9f3bfdff0a6436b3c3fc",
-      "raw": "data/raw/f7/f7b961ab30123462f71f12012ae6f78aab8af675320c9f3bfdff0a6436b3c3fc.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "be55faf0a757657c179f845ae769e1ecba810c2cf2131b8e7d81b8550d72d0cd",
+      "raw": "data/raw/be/be55faf0a757657c179f845ae769e1ecba810c2cf2131b8e7d81b8550d72d0cd.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "deepseek",
       "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md",
       "final_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing.md",
       "status": "parsed",
-      "sha256": "d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f",
-      "raw": "data/raw/d8/d8af508ff7f08e0aa2e78775c1d84dfbae34c5efd96243562936786210043a5f.md.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f",
+      "raw": "data/raw/d4/d4f3e46b58ff5ee5c1ace1296e3ad297585d1bc0d766324410f89c2c01afe37f.md.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 4,
       "count": 4
     },
@@ -4885,9 +4880,9 @@
       "url": "https://platform.kimi.com/docs/pricing/chat",
       "final_url": "https://platform.kimi.com/docs/pricing/chat",
       "status": "parsed",
-      "sha256": "f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865",
-      "raw": "data/raw/f2/f277d51f1bc873a2a36585f29b02865bb01a02a9876476ab9c538448d7693865.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd",
+      "raw": "data/raw/33/33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 4,
       "count": 4
     },
@@ -4898,7 +4893,7 @@
       "status": "parsed",
       "sha256": "8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0",
       "raw": "data/raw/8e/8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0.md.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 45,
       "count": 6
     },
@@ -4907,18 +4902,18 @@
       "url": "https://www.volcengine.com/docs/82379/1544106",
       "final_url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
       "status": "archived",
-      "sha256": "7f08488d78fd8acd33038945bc96beb199854b296299500f44c85c650585e3ba",
-      "raw": "data/raw/7f/7f08488d78fd8acd33038945bc96beb199854b296299500f44c85c650585e3ba.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "3fd8bccd695c9925cb2bbc32cef35a24651ddaa2fa706acc073a2d6b82c26e16",
+      "raw": "data/raw/3f/3fd8bccd695c9925cb2bbc32cef35a24651ddaa2fa706acc073a2d6b82c26e16.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "siliconflow",
       "url": "https://siliconflow.cn/pricing",
       "final_url": "https://www.siliconflow.cn/pricing",
       "status": "parsed",
-      "sha256": "4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023",
-      "raw": "data/raw/49/4906eea0966bbf1a364802431fe22388bfd3e474a37c1daba6f9f498a567f023.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22",
+      "raw": "data/raw/2e/2ee8a28e1c27d36e267735d035e76a8dd9aa03a65ef386f173667830e7726a22.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 31,
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: siliconflow:XingChenAGI/Xing4.1-Preview:standard / input"
@@ -4930,18 +4925,18 @@
       "url": "https://cloud.tencent.com/document/product/1729/97731",
       "final_url": "https://cloud.tencent.com/document/product/1823/130054",
       "status": "archived",
-      "sha256": "53c90602d22a5ff2e2c9904800d949f4b8bccff2e28a510a3335712c96899b04",
-      "raw": "data/raw/53/53c90602d22a5ff2e2c9904800d949f4b8bccff2e28a510a3335712c96899b04.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "9aae0965be59a406ab887b9230e140c9e66ac87ccab7750bd8661df028c413f6",
+      "raw": "data/raw/9a/9aae0965be59a406ab887b9230e140c9e66ac87ccab7750bd8661df028c413f6.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "minimax",
       "url": "https://platform.minimax.cn/docs/pricing/overview",
       "final_url": "https://platform.minimax.cn/docs/pricing/overview",
       "status": "parsed",
-      "sha256": "9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b",
-      "raw": "data/raw/9a/9a4fa6070cbb8f18c8541bf83b3e709f777f3195429fa42ae7c8de1acc90234b.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
+      "sha256": "b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21",
+      "raw": "data/raw/b9/b988cf880c0c80aea375729cc86790936163aa32f7afce5b1d7235b5a4d92a21.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
       "catalog_count": 4,
       "count": 4
     },
@@ -4950,18 +4945,18 @@
       "url": "https://mistral.ai/pricing",
       "final_url": "https://mistral.ai/pricing/",
       "status": "archived",
-      "sha256": "e88b60c3bd00476a08b49fd6fb8a2639be1201498523243e428def4dbfffc5f8",
-      "raw": "data/raw/e8/e88b60c3bd00476a08b49fd6fb8a2639be1201498523243e428def4dbfffc5f8.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "5d1901508c263bb58844c2ec76d24e97b60f5c862049d5d4211037e87f92d8f0",
+      "raw": "data/raw/5d/5d1901508c263bb58844c2ec76d24e97b60f5c862049d5d4211037e87f92d8f0.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "xai",
       "url": "https://docs.x.ai/docs/models",
       "final_url": "https://docs.grok.com/developers/models",
       "status": "archived",
-      "sha256": "d0c11baab49f94dbcebc9d2acac3aab29d0862667e7cca9141d7cef8f3387e74",
-      "raw": "data/raw/d0/d0c11baab49f94dbcebc9d2acac3aab29d0862667e7cca9141d7cef8f3387e74.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "d2deca9e2c3c73ae52c7249068606c3dc33f54e0afcfadc752c1495b91752bc6",
+      "raw": "data/raw/d2/d2deca9e2c3c73ae52c7249068606c3dc33f54e0afcfadc752c1495b91752bc6.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "together_ai",
@@ -4970,17 +4965,17 @@
       "status": "archived",
       "sha256": "b1c7e905f2600780cd59950c713ed11405baca57b2c3c5cff19d11bed98fe2e3",
       "raw": "data/raw/b1/b1c7e905f2600780cd59950c713ed11405baca57b2c3c5cff19d11bed98fe2e3.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "deepinfra",
       "url": "https://api.deepinfra.com/models/list",
       "final_url": "https://api.deepinfra.com/models/list",
       "status": "parsed",
-      "sha256": "65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957",
-      "raw": "data/raw/65/65cc2db6dc6676d290319b12de0e51a482ab918c37863545d6fa6b54d95e2957.json.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00",
-      "catalog_count": 92,
+      "sha256": "558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc",
+      "raw": "data/raw/55/558ea5b282577607003e4ce5da04203a5444122b8b42d9453d4c668ad63053bc.json.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00",
+      "catalog_count": 93,
       "warnings": [
         "Price changed over 50% or crossed zero; manual review required: deepinfra:deepseek-ai/DeepSeek-V4.1-Flash-1214:standard / input"
       ],
@@ -4991,27 +4986,27 @@
       "url": "https://fireworks.ai/pricing",
       "final_url": "https://fireworks.ai/pricing",
       "status": "archived",
-      "sha256": "d9949ef6b12bf614583e9f5403b2167f954d683fd7ded530944654b97be55ecc",
-      "raw": "data/raw/d9/d9949ef6b12bf614583e9f5403b2167f954d683fd7ded530944654b97be55ecc.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "ac6de2b50e4f1359149b8fe8d3cabab8efc26b0ab6e2fdde4acce8d637ee99ac",
+      "raw": "data/raw/ac/ac6de2b50e4f1359149b8fe8d3cabab8efc26b0ab6e2fdde4acce8d637ee99ac.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "bedrock",
       "url": "https://aws.amazon.com/bedrock/pricing/",
       "final_url": "https://aws.amazon.com/bedrock/pricing/",
       "status": "archived",
-      "sha256": "6aa3e1fe7454e185388d9a33098455cf275e8223839fd0c6ab40e3090c275a3c",
-      "raw": "data/raw/6a/6aa3e1fe7454e185388d9a33098455cf275e8223839fd0c6ab40e3090c275a3c.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "a9cc72d93547b7984a0b765c0b522b88a8e2000e229d3c2713dea39913481f9f",
+      "raw": "data/raw/a9/a9cc72d93547b7984a0b765c0b522b88a8e2000e229d3c2713dea39913481f9f.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     },
     {
       "provider": "azure",
       "url": "https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/",
       "final_url": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
       "status": "archived",
-      "sha256": "4f9e2f4f3b9e68261f5059c56874dfaeb98428ccbea3931767820ce98348c39e",
-      "raw": "data/raw/4f/4f9e2f4f3b9e68261f5059c56874dfaeb98428ccbea3931767820ce98348c39e.html.gz",
-      "fetched_at": "2026-12-25T09:07:16.199559+00:00"
+      "sha256": "140dbae06461179750092b2b299c635790a217253ccc90f48766950dc273d7be",
+      "raw": "data/raw/14/140dbae06461179750092b2b299c635790a217253ccc90f48766950dc273d7be.html.gz",
+      "fetched_at": "2026-12-26T08:44:52.043919+00:00"
     }
   ],
   "first_seen": {
@@ -7242,20 +7237,24 @@
     "deepinfra/zai-org/glm-5.4": "2026-12-24T08:57:10.692169+00:00",
     "bedrock/in.anthropic.claude-haiku-4-5-20251001-v1:0": "2026-12-25T09:07:16.199559+00:00",
     "bedrock/in.anthropic.claude-sonnet-5-6": "2026-12-25T09:07:16.199559+00:00",
-    "fireworks_ai/fireworks_ai/accounts/fireworks/models/glm-5p4": "2026-12-25T09:07:16.199559+00:00"
+    "fireworks_ai/fireworks_ai/accounts/fireworks/models/glm-5p4": "2026-12-25T09:07:16.199559+00:00",
+    "openrouter/moonshotai/kimi-k3.2-flash": "2026-12-26T08:44:52.043919+00:00",
+    "openrouter/tencent/hy4.1-flash:tee": "2026-12-26T08:44:52.043919+00:00",
+    "deepinfra/inclusionai/ling-3.3-flash": "2026-12-26T08:44:52.043919+00:00",
+    "fireworks_ai/fireworks_ai/accounts/fireworks/models/hy4p1-flash": "2026-12-26T08:44:52.043919+00:00"
   },
   "catalog_counts": {
-    "openrouter": 480,
+    "openrouter": 482,
     "bailian": 246,
     "siliconflow": 31,
     "minimax": 4,
     "moonshot": 4,
     "zhipu": 45,
     "deepseek": 4,
-    "deepinfra": 92,
+    "deepinfra": 93,
     "openai": 45,
     "anthropic": 24,
-    "community": 1147
+    "community": 1148
   },
   "quarantined": [
     {
